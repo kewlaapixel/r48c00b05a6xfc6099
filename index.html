@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<title>ACORNLSKEWL · PINDAH</title>
+<style>
+:root {
+  --mag: #e02ad0; --cy: #31c7d8; --ind: #5b3df5; --ink: #f4f1ff; --mut: #aaa4d8; --line: rgba(150, 120, 255, .35);
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  background: radial-gradient(ellipse 70% 60% at 62% 46%, #251b82 0%, #150d52 48%, #08072a 100%);
+  color: var(--ink);
+  font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  overflow-x: hidden;
+}
+#mua0dl { position: fixed; inset: 0; overflow: hidden; pointer-events: none; }
+#mua0dl::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 55%, rgba(4, 3, 20, .65) 100%); }
+.sh { position: absolute; color: var(--c); animation: drift var(--d) ease-in-out infinite alternate; }
+.sh.dash { height: 4px; border-radius: 4px; background: currentColor; box-shadow: 0 0 10px currentColor; }
+.sh svg { display: block; overflow: visible; }
+@keyframes drift {
+  from { transform: translate3d(-8px, -10px, 0) rotate(var(--r)); }
+  to   { transform: translate3d(10px, 12px, 0) rotate(calc(var(--r) + 8deg)); }
+}
+
+main {
+  position: relative; z-index: 1; min-height: 100%; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 22px; padding: 28px 16px calc(28px + env(safe-area-inset-bottom));
+}
+.brand { margin: 0; text-align: center; transform: rotate(-4deg); line-height: .9; user-select: none; }
+.brand .we {
+  display: block; font: italic 900 clamp(20px, 5vw, 30px)/1 "Arial Black", Impact, system-ui, sans-serif;
+  color: #fff; text-transform: lowercase; letter-spacing: .02em; transform: skewX(-10deg);
+  text-shadow: -2px 2px 0 var(--mag), 2px 2px 0 var(--cy); margin-bottom: 4px;
+}
+.brand .name {
+  display: block; font: italic 900 clamp(34px, 10vw, 64px)/1 Impact, "Arial Black", "Haettenschweiler", system-ui, sans-serif;
+  color: #fff; letter-spacing: -.01em; transform: skewX(-10deg);
+  text-shadow: -3px 3px 0 var(--mag), 3px 3px 0 var(--cy);
+}
+
+.card {
+  width: min(100%, 420px); padding: 22px 20px 18px; border-radius: 18px;
+  background: linear-gradient(180deg, rgba(25, 17, 84, .78), rgba(12, 8, 46, .84));
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  border: 1px solid var(--line); box-shadow: 0 0 0 1px rgba(224, 42, 208, .12), 0 18px 60px rgba(4, 2, 30, .6), 0 0 40px rgba(91, 61, 245, .25);
+}
+.lbl { margin: 0 0 12px; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--cy); }
+.row { display: flex; gap: 10px; flex-wrap: wrap; }
+.btn {
+  flex: 1 1 140px; min-height: 46px; padding: 0 16px; border-radius: 12px; border: 1px solid var(--line);
+  background: rgba(91, 61, 245, .22); color: var(--ink); font-family: inherit; font-weight: 600; font-size: 15px; line-height: 1; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center; text-decoration: none;
+}
+.btn:hover { background: rgba(91, 61, 245, .38); }
+.btn.primary { background: linear-gradient(90deg, #c321b6, #2aa9ba); border-color: transparent; color: #fff; text-shadow: 0 1px 0 rgba(0, 0, 0, .25); }
+.btn.primary:hover { filter: brightness(1.1); }
+.btn:disabled { opacity: .5; cursor: default; }
+.btn:focus-visible, input:focus-visible { outline: 2px solid var(--cy); outline-offset: 2px; }
+[hidden] { display: none !important; }
+.wel .ok { width: 64px; height: 64px; margin: 0 auto 14px; border-radius: 50%; display: grid; place-items: center; background: radial-gradient(circle, rgba(49, 199, 216, .25), rgba(224, 42, 208, .12)); box-shadow: 0 0 0 1px rgba(49, 199, 216, .45), 0 0 28px rgba(49, 199, 216, .35); animation: wpop .5s ease-out; }
+.lbl .on { display: inline-flex; align-items: center; gap: 8px; color: #5fe0a0; }
+.lbl .on i { width: 7px; height: 7px; border-radius: 50%; background: #5fe0a0; box-shadow: 0 0 0 4px rgba(95, 224, 160, .18), 0 0 10px #5fe0a0; animation: onp 1.6s ease-in-out infinite; }
+@keyframes wpop { from { transform: scale(.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .sh, .dot, .gear { animation: none; } }
+.mv { text-align: center; padding: 6px 0 2px; }
+.mv h2 { margin: 0 0 6px; font-size: 21px; font-weight: 800; color: var(--ink); }
+.mv p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--mut); }
+.nl { display: block; margin: 16px 0 14px; padding: 14px 10px; border-radius: 12px; text-decoration: none; font: 700 15px/1.3 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: #7ff0f6; word-break: break-all; background: rgba(8, 6, 40, .7); border: 1px solid rgba(49, 199, 216, .45); box-shadow: inset 0 0 22px rgba(49, 199, 216, .12), 0 0 18px rgba(49, 199, 216, .18); }
+.ty { margin: 2px 0 0 !important; font-size: 15px !important; font-weight: 700; background: linear-gradient(90deg, var(--mag), var(--cy)); -webkit-background-clip: text; background-clip: text; color: transparent !important; }
+.nl:hover { border-color: rgba(224, 42, 208, .6); }
+</style>
+</head>
+<body>
+<div id="mua0dl" aria-hidden="true"></div>
+<main>
+  <h1 class="brand"><span class="we">we are</span><span class="name">ACORNLSKEWL</span></h1>
+  <section class="card">
+    <p class="lbl">PINDAH</p>
+    <div class="mv">
+      <div class="wel"><div class="ok"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#7ff0f6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></div></div>
+      <h2>Situs sudah pindah</h2>
+      <p>Gunakan link baru di bawah ini.</p>
+      <a class="nl" href="https://kewlaapixel.github.io/acornlskewl/">kewlaapixel.github.io/acornlskewl</a>
+      <p class="ty">Terima kasih sudah bersama kami</p>
+    </div>
+  </section>
+</main>
+<script>
+(function shapes() {
+    var colors = [ '#e02ad0', '#31c7d8', '#5b3df5', '#d9d6f5' ];
+    var bg = document.getElementById('mua0dl'), html = '', i, rnd = function(a, b) {
+      return a + Math.random() * (b - a);
+    };
+    function pick() {
+      return colors[Math.floor(Math.random() * colors.length)];
+    }
+    var kinds = [ 'dash', 'dash', 'dash', 'dash', 'ring', 'sq', 'tri', 'x', 'zig' ];
+    for (i = 0; i < 38; i++) {
+      var k = kinds[Math.floor(Math.random() * kinds.length)], c = pick(), s = rnd(14, 26);
+      var st = 'left:' + rnd(-2, 98).toFixed(1) + '%;top:' + rnd(-2, 98).toFixed(1) + '%;--c:' + c + ';--d:' + rnd(7, 15).toFixed(1) + 's;--r:' + rnd(-25, 25).toFixed(0) + 'deg;opacity:' + rnd(.55, 1).toFixed(2) + ';filter:blur(' + (Math.random() < .3 ? rnd(1, 2.5).toFixed(1) : 0) + 'px);animation-delay:-' + rnd(0, 10).toFixed(1) + 's;';
+      if (k === 'dash') html += '<i class="sh dash" style="' + st + 'width:' + rnd(28, 130).toFixed(0) + 'px"></i>'; else {
+        var g = '';
+        if (k === 'ring') g = '<circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="3"/>';
+        if (k === 'sq') g = '<rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="3"/>';
+        if (k === 'tri') g = '<path d="M12 4 21 20H3Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>';
+        if (k === 'x') g = '<path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>';
+        if (k === 'zig') g = '<path d="M1 16l5-8 5 8 5-8 5 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>';
+        html += '<span class="sh" style="' + st + '"><svg width="' + s.toFixed(0) + '" height="' + s.toFixed(0) + '" viewBox="0 0 24 24" style="filter:drop-shadow(0 0 6px currentColor)">' + g + '</svg></span>';
+      }
+    }
+    bg.innerHTML = html;
+  })();
+</script>
+</body>
+</html>
